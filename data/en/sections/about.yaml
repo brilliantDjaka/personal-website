@@ -1,0 +1,53 @@
+section:
+  name: About
+  id: about
+  enable: true
+  weight: 1
+  showOnNavbar: true
+
+designation: Software Engineer
+company:
+  name: RedSquare Software
+  url: "https://redsquare.software/"
+
+location: "Jakarta, Indonesia"
+
+summary: |
+  I'm a software engineer with 6+ years of experience building Node.js services and React applications. I'm currently working remotely for RedSquare Software, a Malaysia-based software company.
+
+  I'm strong in PostgreSQL for transactional systems that need atomicity, rollback, and numeric precision, and in MongoDB for high-concurrency workloads using denormalization, aggregation, and indexing. I've worked across the full lifecycle of containerized services on Kubernetes — from deployment to monitoring, alerting, and root-cause tracing of production issues through service logs.
+
+  At Pijar Sekolah, I developed and maintained the Exam module serving up to 200k concurrent users at peak and maintained 30+ microservice repositories. I've also built event-driven services with Kafka, worked with AWS ECS (Fargate), Datadog, and SonarQube, and applied CQS and DDD patterns in Node.js.
+
+  Alongside my main work, I build hobby and side projects such as selling APIs on RapidAPI.
+
+socialLinks:
+  - name: Email
+    icon: "fas fa-envelope"
+    url: "brian.rofiq@gmail.com"
+  - name: Github
+    icon: "fab fa-github"
+    url: "https://github.com/brilliantDjaka"
+  - name: LinkedIn
+    icon: "fab fa-linkedin"
+    url: "https://www.linkedin.com/in/brilliantdjaka"
+  - name: RapidAPI
+    icon: "fas fa-code"
+    url: "https://rapidapi.com/user/brian.rofiq"
+
+resourceLinks:
+  - title: "Resume"
+    url: "https://resume.brilliantdjaka.my.id/"
+  - title: "RapidAPI Profile"
+    url: "https://rapidapi.com/user/brian.rofiq"
+
+badges:
+  - type: certification
+    name: "AWS Certified AI Practitioner"
+    issuer: "Amazon Web Services"
+    logo: /images/sections/certifications/aws.svg
+
+  - type: certification
+    name: "AWS Partner: Technical Accredited – Training Badge"
+    issuer: "Amazon Web Services"
+    logo: /images/sections/certifications/aws.svg

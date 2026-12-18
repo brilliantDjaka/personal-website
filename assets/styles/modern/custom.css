@@ -1,0 +1,19 @@
+/* Site accent color (light theme). Dark mode keeps the theme's neutral palette. */
+:root:not(.dark) {
+  --primary: #1e293b;
+  --primary-foreground: #ffffff;
+  --link: #1e293b;
+  --ring: #1e293b;
+}
+
+/* Keep brand logos legible on dark cards. */
+:root.dark .portfolio-modern .skill-icon,
+:root.dark .portfolio-modern .project-logo {
+  background: #ffffff !important;
+}
+
+.portfolio-modern .cert-seal-logo {
+  width: 72%;
+  height: 72%;
+  object-fit: contain;
+}

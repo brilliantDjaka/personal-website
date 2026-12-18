@@ -1,0 +1,42 @@
+section:
+  name: Projects
+  id: projects
+  enable: true
+  weight: 5
+  showOnNavbar: true
+  filter: true
+
+buttons:
+  - name: All
+    filter: "all"
+  - name: Side Project
+    filter: "side-project"
+  - name: Tooling
+    filter: "tooling"
+
+projects:
+  - name: AI Chat – Fullstack AI Assistant
+    logo: /images/sections/projects/ai-chat-icon.svg
+    image: /images/sections/projects/ai-chat.png
+    role: Fullstack Developer
+    timeline: "2026"
+    url: "https://aichat.brilliantdjaka.my.id/"
+    summary: "A fullstack AI chat app with passkey sign-in, streaming replies, file attachments, and chat modes."
+    tags: ["side-project", "ai", "fullstack"]
+
+  - name: Mabrur App – Travel Umroh Website
+    logo: /images/sections/projects/mabrur.svg
+    image: /images/sections/projects/travel-umroh.png
+    role: Developer
+    timeline: "2026"
+    url: "https://umroh-web-production.up.railway.app/"
+    summary: "A comprehensive system to manage Travel Umroh & Haji packages and bookings."
+    tags: ["side-project", "web"]
+
+  - name: ZRAM Workbench
+    logo: /images/sections/projects/zram.svg
+    role: Author
+    timeline: "2026"
+    repo: "https://github.com/brilliantDjaka/zram-workbench"
+    summary: "Benchmarking harness and results comparing Linux ZRAM compression algorithms on a memory-constrained laptop."
+    tags: ["tooling", "linux", "benchmark"]

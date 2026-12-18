@@ -1,0 +1,52 @@
+section:
+  name: Experiences
+  id: experiences
+  enable: true
+  weight: 2
+  showOnNavbar: true
+
+experiences:
+  - company:
+      name: RedSquare Software
+      url: "https://redsquare.software/"
+      location: "Remote, Malaysia"
+      overview: "RedSquare Software builds software solutions that solve business problems for government and enterprises."
+    positions:
+      - designation: Software Engineer
+        start: August 2025
+        responsibilities:
+          - "Own the frontend and backend of an ERP system for a multi-outlet clinic client."
+          - "Build UI based on client requirements with React and TanStack (AI-assisted)."
+          - "Design ERD schemas and write ORM and raw SQL queries for PostgreSQL databases."
+          - "Develop Node.js and Nest.js APIs for transactional flows that need atomicity and rollback, and for financial features where numeric precision matters."
+          - "Deploy multiple applications on AWS ECS (Fargate)."
+          - "Work with coding agents while staying hands-on with the core code flow, and communicate with cross-functional teams in English."
+
+  - company:
+      name: Pijar Sekolah by Telkom Indonesia
+      url: "https://pijarsekolah.id/"
+      location: "Jakarta, Indonesia"
+      overview: "Pijar Sekolah is a digital education product by Telkom Indonesia helping schools, teachers, and students with daily tasks, exams, attendance, and academic reporting."
+    positions:
+      - designation: Backend Developer
+        start: June 2020
+        end: July 2025
+        responsibilities:
+          - "Developed and maintained the Exam module of Pijar Sekolah, serving up to 200k concurrent users at peak."
+          - "Maintained 30+ microservice repositories: hotfixes, dependency upgrades, and feature deployments."
+          - "Built services with CQS and DDD patterns in JavaScript (Node.js) and applied event-driven architecture with a message broker (Kafka)."
+          - "Worked with MongoDB — data denormalization, aggregation queries, and index maintenance."
+          - "Used Datadog to monitor performance, resource usage, and errors; handled deployments in a Kubernetes environment (deployments, routes, pods)."
+          - "Maintained code quality with SonarQube and remediated security findings from VAPT assessments."
+
+  - company:
+      name: CODEX by Telkom Indonesia
+      location: "Jakarta, Indonesia"
+      overview: "CODEX is a Telkom Indonesia product built to monitor employees across the company."
+    positions:
+      - designation: Backend Developer Intern
+        start: July 2019
+        end: September 2019
+        responsibilities:
+          - "Developed a monitoring dashboard that tracked talent performance from Jira and GitLab APIs."
+          - "Worked in Scrum sprints and designed the database structure with a NoSQL database (MongoDB)."

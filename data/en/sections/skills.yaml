@@ -1,0 +1,128 @@
+section:
+  name: Skills
+  id: skills
+  enable: true
+  weight: 3
+  showOnNavbar: true
+  filter: true
+
+buttons:
+  - name: All
+    filter: "all"
+  - name: Backend
+    filter: "backend"
+  - name: Frontend
+    filter: "frontend"
+  - name: Data
+    filter: "data"
+  - name: Cloud & DevOps
+    filter: "cloud"
+  - name: Tools
+    filter: "tools"
+
+skills:
+  - name: Node.js & JavaScript
+    logo: /images/sections/skills/nodejs.svg
+    summary: "Primary runtime for backend services and APIs — building services with CQS and DDD patterns."
+    categories: ["backend"]
+    url: "https://nodejs.org/"
+
+  - name: Nest.js
+    logo: /images/sections/skills/nestjs.svg
+    summary: "Developing Node.js APIs with Nest.js, including transactional flows with atomicity and rollback."
+    categories: ["backend"]
+    url: "https://nestjs.com/"
+
+  - name: Express.js
+    logo: /images/sections/skills/express.svg
+    summary: "Building backend services with a customized Express.js repository."
+    categories: ["backend"]
+    url: "https://expressjs.com/"
+
+  - name: Kafka
+    logo: /images/sections/skills/kafka.svg
+    summary: "Event-driven architecture with a message broker (Kafka) for communication between microservices."
+    categories: ["backend"]
+    url: "https://kafka.apache.org/"
+
+  - name: Microservices
+    logo: /images/sections/skills/microservices.svg
+    summary: "Developing and maintaining independent services at scale — 30+ microservice repositories across the product."
+    categories: ["backend"]
+
+  - name: REST API Design
+    logo: /images/sections/skills/rest-api.svg
+    summary: "Building performant APIs and transactional flows with atomicity, rollback, and numeric precision."
+    categories: ["backend"]
+
+  - name: React
+    logo: /images/sections/skills/react.svg
+    summary: "Building UI based on client requirements with React for an ERP system."
+    categories: ["frontend"]
+    url: "https://react.dev/"
+
+  - name: TanStack
+    logo: /images/sections/skills/tanstack.svg
+    summary: "Using TanStack for frontend data handling and UI (AI-assisted development)."
+    categories: ["frontend"]
+    url: "https://tanstack.com/"
+
+  - name: PostgreSQL
+    logo: /images/sections/skills/postgresql.svg
+    summary: "ERD schema design and ORM/raw SQL queries for transactional systems that need atomicity, rollback, and numeric precision."
+    categories: ["data"]
+    url: "https://www.postgresql.org/"
+
+  - name: MongoDB
+    logo: /images/sections/skills/mongodb.svg
+    summary: "High-concurrency workloads using data denormalization, aggregation queries, and index maintenance."
+    categories: ["data"]
+    url: "https://www.mongodb.com/"
+
+  - name: Redis
+    logo: /images/sections/skills/redis.svg
+    summary: "Caching and fast in-memory data access for backend services."
+    categories: ["data"]
+    url: "https://redis.io/"
+
+  - name: AWS (ECS / Fargate)
+    logo: /images/sections/skills/aws.svg
+    summary: "Deploying and running multiple applications on AWS ECS (Fargate). AWS Certified AI Practitioner."
+    categories: ["cloud"]
+    url: "https://aws.amazon.com/"
+
+  - name: Kubernetes
+    logo: /images/sections/skills/kubernetes.svg
+    summary: "Handling deployments, routes, and pods; monitoring and troubleshooting containerized services in production."
+    categories: ["cloud"]
+    url: "https://kubernetes.io/"
+
+  - name: Datadog
+    logo: /images/sections/skills/datadog.svg
+    summary: "Monitoring performance, resource usage, and errors — with alerting and root-cause tracing through service logs."
+    categories: ["cloud"]
+    url: "https://www.datadoghq.com/"
+
+  - name: SonarQube
+    logo: /images/sections/skills/sonarqube.svg
+    summary: "Maintaining code quality with SonarQube."
+    categories: ["tools"]
+    url: "https://www.sonarsource.com/products/sonarqube/"
+
+  - name: DefectDojo
+    logo: /images/sections/skills/defectdojo.svg
+    summary: "Tracking and remediating security findings from VAPT assessments with DefectDojo."
+    categories: ["tools"]
+    url: "https://www.defectdojo.com/"
+
+  - name: Git
+    logo: /images/sections/skills/git.svg
+    summary: "Maintaining repositories, code reviews, resolving conflicts, and Git-based workflows across 30+ repos."
+    categories: ["tools"]
+    url: "https://git-scm.com/"
+
+  - name: Agile, Scrum & Jira
+    logo: /images/sections/skills/jira.svg
+    summary: "Working in Scrum sprints with Jira, daily collaboration, and cross-functional team communication."
+    categories: ["tools"]
+    url: "https://www.atlassian.com/software/jira"

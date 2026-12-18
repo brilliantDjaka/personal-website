@@ -1,0 +1,21 @@
+section:
+  name: Education
+  id: education
+  enable: true
+  weight: 4
+  showOnNavbar: true
+
+degrees:
+  - name: Bachelor of Information Systems
+    timeframe: "2020 – 2024"
+    institution:
+      name: Bina Nusantara University (Binus)
+      url: "https://www.binus.ac.id/"
+    customSections:
+      - name: Thesis
+        content: "Building a Learning Management System for a school."
+
+  - name: Programming
+    timeframe: "2017 – 2020"
+    institution:
+      name: Telkom Malang Vocational High School

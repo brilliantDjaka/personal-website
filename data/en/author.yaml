@@ -1,0 +1,15 @@
+# Author information shown in the hero and footer.
+name: "Brilliant Djaka"
+nickname: "Brian"
+greeting: "Hi, I'm"
+image: "images/author/brilliant.png"
+
+contactInfo:
+  email: "brian.rofiq@gmail.com"
+  github: brilliantDjaka
+  linkedin: brilliantdjaka
+
+summary:
+  - "6+ years building Node.js services and React apps"
+  - "Exam platform serving up to 200k concurrent users"
+  - "PostgreSQL, MongoDB, Kafka, AWS, Kubernetes"
