@@ -1,4 +1,4 @@
-module github.com/brilliantDjaka/website
+module github.com/brilliantDjaka/personal-website
 
 go 1.27.4
 

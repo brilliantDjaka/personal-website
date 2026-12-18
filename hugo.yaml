@@ -78,7 +78,7 @@ params:
     inverted: /images/site/avatar.png
     favicon: /images/site/favicon.svg
 
-  gitRepo: https://github.com/brilliantDjaka/website
+  gitRepo: https://github.com/brilliantDjaka/personal-website
   gitBranch: main
 
   topNavbar:
