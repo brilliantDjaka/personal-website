@@ -19,8 +19,6 @@ summary: |
 
   At Pijar Sekolah, I developed and maintained the Exam module serving up to 200k concurrent users at peak and maintained 30+ microservice repositories. I've also built event-driven services with Kafka, worked with AWS ECS (Fargate), Datadog, and SonarQube, and applied CQS and DDD patterns in Node.js.
 
-  Alongside my main work, I build hobby and side projects such as selling APIs on RapidAPI.
-
 socialLinks:
   - name: Email
     icon: "fas fa-envelope"
@@ -31,15 +29,10 @@ socialLinks:
   - name: LinkedIn
     icon: "fab fa-linkedin"
     url: "https://www.linkedin.com/in/brilliantdjaka"
-  - name: RapidAPI
-    icon: "fas fa-code"
-    url: "https://rapidapi.com/user/brian.rofiq"
 
 resourceLinks:
   - title: "Resume"
     url: "https://resume.brilliantdjaka.my.id/"
-  - title: "RapidAPI Profile"
-    url: "https://rapidapi.com/user/brian.rofiq"
 
 badges:
   - type: certification
