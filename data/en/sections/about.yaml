@@ -39,8 +39,10 @@ badges:
     name: "AWS Certified AI Practitioner"
     issuer: "Amazon Web Services"
     logo: /images/sections/certifications/aws.svg
+    url: https://www.credly.com/badges/b7f3c0cb-2f84-4813-90e1-435f8367e59e
 
   - type: certification
     name: "AWS Partner: Technical Accredited – Training Badge"
     issuer: "Amazon Web Services"
     logo: /images/sections/certifications/aws.svg
+    url: https://www.credly.com/badges/19a2fc76-d78d-468d-87f5-279ff1f0e658
