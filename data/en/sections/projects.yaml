@@ -8,13 +8,21 @@ section:
 
 buttons:
   - name: All
-    filter: "all"
+    filter: "All"
   - name: Side Project
-    filter: "side-project"
-  - name: Tooling
-    filter: "tooling"
+    filter: "Side Project"
+  - name: Tools
+    filter: "Tools"
 
 projects:
+  - name: What Pandoc Can Do – Local Document Converter
+    logo: /images/sections/projects/pandoc.svg
+    role: Developer
+    timeline: "2026"
+    url: "https://pandoc.brilliantdjaka.my.id/"
+    summary: "A browser-based document converter powered by Pandoc 3.14 compiled to WebAssembly — converts Markdown, HTML, Word, LaTeX, EPUB and CSV locally with zero uploads."
+    tags: ["Side Project", "Tools"]
+
   - name: AI Chat – Fullstack AI Assistant
     logo: /images/sections/projects/ai-chat-icon.svg
     image: /images/sections/projects/ai-chat.png
@@ -22,7 +30,7 @@ projects:
     timeline: "2026"
     url: "https://aichat.brilliantdjaka.my.id/"
     summary: "A fullstack AI chat app with passkey sign-in, streaming replies, file attachments, and chat modes."
-    tags: ["side-project", "ai", "fullstack"]
+    tags: ["Side Project", "AI Implementation", "PWA"]
 
   - name: Mabrur App – Travel Umroh Website
     logo: /images/sections/projects/mabrur.svg
@@ -31,7 +39,7 @@ projects:
     timeline: "2026"
     url: "https://umroh-web-production.up.railway.app/"
     summary: "A comprehensive system to manage Travel Umroh & Haji packages and bookings."
-    tags: ["side-project", "web"]
+    tags: ["Side Project", "Travel Management Web"]
 
   - name: ZRAM Workbench
     logo: /images/sections/projects/zram.svg
@@ -39,4 +47,4 @@ projects:
     timeline: "2026"
     repo: "https://github.com/brilliantDjaka/zram-workbench"
     summary: "Benchmarking harness and results comparing Linux ZRAM compression algorithms on a memory-constrained laptop."
-    tags: ["tooling", "linux", "benchmark"]
+    tags: ["Tools", "Benchmark", "Linux"]
