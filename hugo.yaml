@@ -74,8 +74,6 @@ sitemap:
 
 params:
   logo:
-    main: /images/site/avatar.png
-    inverted: /images/site/avatar.png
     favicon: /images/site/favicon.svg
 
   gitRepo: https://github.com/brilliantDjaka/personal-website
