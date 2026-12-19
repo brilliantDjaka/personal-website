@@ -5,6 +5,7 @@ section:
   weight: 3
   showOnNavbar: true
   filter: true
+  visibleCount: 6
 
 buttons:
   - name: All
