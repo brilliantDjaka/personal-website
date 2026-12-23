@@ -48,3 +48,11 @@ projects:
     repo: "https://github.com/brilliantDjaka/zram-workbench"
     summary: "Benchmarking harness and results comparing Linux ZRAM compression algorithms on a memory-constrained laptop."
     tags: ["Tools", "Benchmark", "Linux"]
+
+  - name: Yuk Sholat – GNOME Shell Prayer Times Indicator
+    logo: /images/sections/projects/yuk-sholat.svg
+    role: Author
+    timeline: "2026"
+    repo: "https://github.com/brilliantDjaka/yuk-sholat"
+    summary: "A GNOME Shell extension that shows a live countdown to the next prayer in the top bar, with the full daily schedule and Indonesian city search."
+    tags: ["Side Project", "Tools", "GNOME Extension"]
